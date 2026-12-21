@@ -5,8 +5,16 @@
   <link>https://yashrao10.github.io/signal-log/</link>
   <description>A public trade log, market research, and economic analysis — real moves, real reasoning, no dollar amounts or position sizes.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 24 Nov 2026 12:00:00 -0500</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 09:00:00 -0500</lastBuildDate>
   <atom:link href="https://yashrao10.github.io/signal-log/rss.xml" rel="self" type="application/rss+xml"/>
+
+  <item>
+    <title>Trade Log Catch-Up: Sector Funds, a New Starter, and Routine Top-Ups</title>
+    <link>https://yashrao10.github.io/signal-log/#trade-log</link>
+    <guid isPermaLink="false">2026-12-21-trade-log-nov24-dec17-adds</guid>
+    <pubDate>Mon, 21 Dec 2026 09:00:00 -0500</pubDate>
+    <description><![CDATA[Trade Log caught up on every fill from Nov 24 to Dec 17: a small starter in a newly listed AI model company, single-name adds in a biotech, a drugmaker and a bank, healthcare and energy sector-fund adds across the accounts, and routine S&P 500 and total-market top-ups. Dollar amounts were also removed from older cards to match the site policy.]]></description>
+  </item>
 
   <item>
     <title>November Adds: Core Top-Ups, a Quantum-Theme Starter, and a Momentum-ETF Starter</title>
